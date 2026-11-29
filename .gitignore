@@ -1,0 +1,14 @@
+# tooling / caches (never part of the app)
+.tools/
+.cache/
+.npm/
+.build/
+__pycache__/
+*.log
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# the uploaded playbook stays out of the repo (it is not part of GymBill)
+uploads/
